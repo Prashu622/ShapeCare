@@ -1,4 +1,4 @@
-# SHAPECARE backend
+# SHAPECARE 
 
 Express + MongoDB (Mongoose) REST API for the SHAPECARE hospital management system.
 Setup of the database is in **ATLAS_SETUP.md**. This file covers running it, the API, and viewing data in **MongoDB Compass**.
