@@ -33,9 +33,8 @@ It was built for the CodeShape Software Solutions internship assignment. The Rea
 
 | | Link |
 |---|---|
-| Frontend (Vercel) | `https://YOUR-APP.vercel.app` |
-| Backend API (Render) | `https://YOUR-API.onrender.com` |
-| Health check | `https://YOUR-API.onrender.com/api/health` |
+
+| Health check | https://shape-care.vercel.app/|
 
 > **Note:** the backend runs on Render's free tier, which sleeps when idle. The first request after a quiet period can take about a minute. Wait a moment and retry.
 
